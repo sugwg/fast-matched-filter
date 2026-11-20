@@ -1,0 +1,14 @@
+venv/
+frames/
+data/
+bank*.hdf
+bank_*/
+*.cache
+injections.hdf
+statHL.hdf
+output_*/
+html_*/
+benchmark_results*.json
+__pycache__/
+*.pyc
+*.log

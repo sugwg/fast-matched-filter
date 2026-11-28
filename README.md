@@ -4,6 +4,8 @@ Configuration files and scripts for the 1-week O2 binary neutron star search and
 multi-core throughput benchmarks in *Thousandfold Faster Searches via Screened
 Multiplicative Matched Filtering* (K. Kacanja and A. H. Nitz, 2026).
 
+**[Interactive Figures (Three-Stage Factorization & Coarse-to-Fine Screening)](https://sugwg.github.io/fast-matched-filter/)**
+
 ## Setup
 
 Python 3.11–3.13 with development headers (`Python.h`) is required.
@@ -66,4 +68,5 @@ and `--plan-only` to build the workflow without submitting.
 - `configs/injections.ini`, `configs/injections_workflow.ini`: BNS injection set
 - `configs/executables.ini`, `configs/plotting.ini`: PyCBC workflow settings
 - `scripts/`: data, bank, search, and benchmark scripts
+- `docs/index.html`: standalone interactive figures (GitHub Pages)
 - `requirements.txt`: pinned Python environment

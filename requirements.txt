@@ -55,7 +55,7 @@ pika==1.4.4
 pillow==13.0.0
 pluggy==1.7.0
 pybind11==3.1.0
-PyCBC @ git+https://github.com/gwastro/pycbc.git@0d2b31507d0999ec05548032eb79fa0f2c22a23f
+PyCBC @ git+https://github.com/gwastro/pycbc.git@refs/pull/5521/head
 pycparser==3.12
 pyerfa==2.0.1.5
 Pygments==2.21.0

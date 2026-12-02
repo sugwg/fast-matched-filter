@@ -17,8 +17,9 @@ pip install --upgrade pip setuptools wheel cython
 pip install -r requirements.txt
 ```
 
-`requirements.txt` pins the exact versions used in the paper, including
-`PyCBC` (`0d2b3150`), `matchedfilter` (`b37724b5`), and `lalsuite==7.26.16`.
+`requirements.txt` installs the environment used in the paper, including
+`PyCBC` ([gwastro/pycbc#5521](https://github.com/gwastro/pycbc/pull/5521)),
+`matchedfilter` (`b37724b5`), and `lalsuite==7.26.16`.
 
 ## Data and Template Bank
 
